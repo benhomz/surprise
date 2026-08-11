@@ -22,11 +22,25 @@ body {
 
 }
 
-#top {
+/* Shared vertical centering used by the question block and the result screen */
+.stack-center {
   display: flex;
   flex-direction: column;
+  justify-content: center;
   align-items: center;
+  text-align: center;
+}
+
+#top {
   transition: transform 0.25s ease;
+}
+
+.result-screen {
+  height: 100vh;
+}
+
+.result-gif {
+  width: 260px;
 }
 
 #snoopy-img {
